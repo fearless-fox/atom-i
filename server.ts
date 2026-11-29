@@ -9,6 +9,7 @@ import path from "path";
 import dotenv from "dotenv";
 import Stripe from "stripe";
 import admin from "firebase-admin";
+import { getFirestore } from "firebase-admin/firestore";
 import { GoogleGenAI, Type, Modality } from "@google/genai";
 import { WebSocketServer, WebSocket } from "ws";
 import { createServer as createViteServer } from "vite";
@@ -38,7 +39,7 @@ function getAdminDb(): admin.firestore.Firestore {
     if (admin.apps.length === 0) {
       admin.initializeApp({ credential: admin.credential.cert(JSON.parse(svcJson)) });
     }
-    adminDb = admin.firestore();
+    adminDb = getFirestore(admin.app(), "ai-studio-goalatomizer-65229a0a-b651-407b-873f-036f7e612071");
   }
   return adminDb;
 }
