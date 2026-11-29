@@ -850,7 +850,7 @@ export function useFirestorePersistence(
               message:
                 err?.message === "sold out"
                   ? "All 199 Founder passes have been claimed."
-                  : "Could not assign a founder number. Please try again.",
+                  : "Could not assign a founder number. Please sign in first, then try again.",
             };
           }
         }
