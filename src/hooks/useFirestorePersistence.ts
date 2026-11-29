@@ -961,7 +961,7 @@ export function useFirestorePersistence(
               founderNumber:
                 userProfile.founderNumber !== undefined && userProfile.founderNumber !== null
                   ? userProfile.founderNumber
-                  : (userProfile.email === "faux.fuax@gmail.com" ? 0 : 138),
+                  : null,
               ...payload,
             },
             { merge: true }
