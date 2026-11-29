@@ -172,7 +172,7 @@ export default function TermsModal({ isOpen, onClose, defaultTab = "terms" }: Te
                     <strong>Operative Tier (Free)</strong>: Visual goal decomposition limited to 3 active objectives, interactive node visualization, and basic local persistence.
                   </li>
                   <li>
-                    <strong>Tactical Pro Subscription ($15/month or $150/year)</strong>: Unlocks unlimited objective atomization, 4-Quadrant Eisenhower Matrix, Chrono Day Planner, and 15 monthly voice debrief minutes.
+                    <strong>Tactical Pro Subscription ($15/month or $160/year)</strong>: Unlocks unlimited objective atomization, 4-Quadrant Eisenhower Matrix, Chrono Day Planner, and 15 monthly voice debrief minutes.
                   </li>
                   <li>
                     <strong>Vanguard Live Subscription ($25/month or $250/year)</strong>: Unlocks all Tactical Pro features, 120 monthly Gemini 3.8 Live Voice coaching minutes, multi-member team synchronization, and priority neural execution.
