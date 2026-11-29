@@ -95,7 +95,7 @@ export const VALID_PROMO_CODES: PromoCodeDefinition[] = [
     voiceMinutes: 240,
     label: "Genesis 199 Founder Allocation",
     description: "Unlocks Option B Lifetime Founder privileges.",
-    founderNumber: 138,
+    founderNumber: 199,
     isFounder: true,
   },
   {
